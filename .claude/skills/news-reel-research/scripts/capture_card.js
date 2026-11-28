@@ -36,7 +36,7 @@ const { chromium } = require('playwright');
       '[class*="banner" i], [id*="banner" i], [class*="donat" i], [id*="donat" i], [class*="newsletter" i], ' +
       '[class*="subscribe" i], [class*="popup" i], [class*="modal" i], [role="dialog"], [class*="paywall" i], ' +
       '[class*="sitenotice" i], [id*="sitenotice" i], [class*="hatnote" i], aside, nav, header:not(:has(h1))')
-      .forEach((el) => el.remove());
+      .forEach((el) => { if (el !== document.body && el !== document.documentElement && !el.querySelector('h1')) el.remove(); });
     document.documentElement.style.overflow = 'auto';
     document.body.style.overflow = 'auto';
 
@@ -48,7 +48,8 @@ const { chromium } = require('playwright');
     // Find smallest block element whose text contains the phrase.
     let best = null;
     for (const el of document.querySelectorAll('p, li, h1, h2, h3, blockquote, div, span, td')) {
-      if (norm(el.innerText || '').includes(target)) {
+      const visible = el.getClientRects().length > 0 && getComputedStyle(el).visibility !== 'hidden';
+      if (visible && norm(el.innerText || '').includes(target)) {
         if (!best || (el.innerText.length < best.innerText.length)) best = el;
       }
     }
@@ -86,7 +87,7 @@ const { chromium } = require('playwright');
     const shoot = async (sel, path, padTop, padBottom) => {
       const el = await page.$(sel);
       if (!el) return false;
-      await el.scrollIntoViewIfNeeded();
+      await el.scrollIntoViewIfNeeded({ timeout: 5000 }).catch(() => {});
       const b = await el.boundingBox();
       const sy = await page.evaluate(() => window.scrollY);
       if (!b) return false;
@@ -95,9 +96,9 @@ const { chromium } = require('playwright');
         clip: { x: 0, y, width: 540, height: Math.min(1600, b.height + padTop + padBottom) } });
       return true;
     };
-    const ok = await shoot('[data-card-target]', out, 24, 24);
+    const ok = await shoot('[data-card-target]', out, 6, 8);
     if (!ok) await page.screenshot({ path: out });
-    await shoot('[data-card-head]', out.replace(/\.png$/i, '') + '_head.png', 20, 20);
+    await shoot('[data-card-head]', out.replace(/\.png$/i, '') + '_head.png', 20, 48);
   }
   console.log(JSON.stringify({ url, out, ...result }, null, 1));
   await browser.close();
