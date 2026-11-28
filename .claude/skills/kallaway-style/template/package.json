@@ -1,0 +1,6 @@
+{
+  "name": "kallaway-reel",
+  "private": true,
+  "scripts": {"still": "remotion still src/index.ts Reel", "render": "remotion render src/index.ts Reel"},
+  "dependencies": {"remotion": "4.0.300", "@remotion/cli": "4.0.300", "@remotion/bundler": "4.0.300", "@remotion/renderer": "4.0.300", "react": "18.3.1", "react-dom": "18.3.1"}
+}

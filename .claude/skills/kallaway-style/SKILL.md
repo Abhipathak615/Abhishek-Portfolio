@@ -1,216 +1,173 @@
 ---
 name: kallaway-style
-description: Edit a raw talking-head reel (9:16) in the "Kallaway style" — fast-paced educational creator edit with a dark dot-grid canvas, speaker in a rounded bottom card, animated framework diagrams up top, word-by-word white Inter captions, bold-sans + italic-serif headlines, red accents, whoosh/pop/bass-hit SFX and a "Comment KEYWORD" CTA. Use whenever the user says "kallaway style", hands over a raw talking-head video to edit "like Kallaway", or asks for this split-screen framework-reel look.
+description: Edit a raw talking-head reel (9:16) in "Kallaway style" — light grid-paper canvas, speaker in a rounded real-background frame with the head popping out above its top edge, real stock B-roll in tilted white cards, animated framework graphics, word-by-word Inter captions, bold-sans + italic-serif headlines, single red accent, whoosh/pop/bass SFX and a share/comment CTA. Full-screen shots keep the original footage. Always shows preview stills before the final render. Use when the user says "kallaway style", hands over a raw talking-head video to edit "like Kallaway", or asks for this split-screen framework-reel look.
 ---
 
 # Kallaway Style — talking-head reel edit
 
-Reverse-engineered from @kallawaymarketing reels (Nov 2026 study of 4 reels:
-"Dopamine Addiction Loop" 1.3M plays, "Claude social media machine" 941K,
-"Comprehension Maxxing", "Application Content"). This file is the spec; follow
-it as the house style when editing the user's raw footage. Recreate the *style*
-with original graphics — never copy his logo, name, footage or exact assets.
+House style built from a study of @kallawaymarketing reels, then tuned with the
+user on a real edit (Nov 2026). Recreate the *style* with original graphics and
+licensed footage — never copy his logo, name, footage or exact assets.
+
+**Bundled here:** `template/` (working Remotion project: `src/Reel.tsx`,
+`Graphics.tsx`, `theme.ts`, `data.ts`, `stills.mjs`) and `scripts/`
+(`transcribe.py`, `matte.py`, `still_cutouts.py`, `sfx.py`, `sheets.py`).
+Copy `template/` into the scratchpad per reel; `data.ts` and the timing lists
+inside `sfx.py` / `still_cutouts.py` / `sheets.py` are per-reel and must be
+rewritten for each new video (they hold the last reel's cut map and beats).
 
 ---
 
-## 1. Format at a glance
+## 1. User's locked preferences (follow unless told otherwise)
+
+1. **Light theme by default.** Dark theme only if asked.
+2. **Split screen (layout B) = pop-out frame:** speaker inside a rounded-corner
+   frame showing the *original background*, with the **head popping out above the
+   frame's top edge** onto the grid canvas. Frame sits fairly high (see §4).
+3. **Full screen (layout A) = original footage, no cutout**, with punch-ins.
+4. **Use real footage** (stock B-roll) wherever a beat shows a real-world thing;
+   drawn graphics only where no footage fits.
+5. **Always show labelled preview stills of the whole reel and wait for "go"
+   before the final render.**
+6. Captions in **Hinglish (Roman script)** for Hindi speech (Inter has no Devanagari);
+   offer Devanagari as an option.
+7. Don't commit or push anything containing the user's face (stills, video) to git.
+
+---
+
+## 2. Format
 
 | Item | Spec |
 |---|---|
-| Canvas | 1080×1920, 30 fps (keep source fps if 25/60) |
-| Length | 45–120 s; sweet spot 60–95 s |
-| Pace | 4–7 visual changes per 10 s. Nothing static for > 2.5 s |
-| Two layouts | **A. Full-screen talking head** · **B. Split: graphic top / speaker card bottom** |
-| Ratio of time | ~40% layout A, ~60% layout B |
-| Mood | Dark, high-contrast, premium, "tech-studio" |
+| Canvas | 1080×1920, 30 fps |
+| Length | 45–120 s (tighten raw by cutting repeats/retakes; ~15% shorter is typical) |
+| Pace | 4–7 visual changes / 10 s, nothing static > 2.5 s, hook changes 3× in 3 s |
+| Time split | ~60% layout B (split), ~40% layout A (full-screen) |
 
 ---
 
-## 2. Colour palette (dark theme — default)
+## 3. Light theme tokens (`template/src/theme.ts`)
 
-| Token | Hex | Use |
+| Token | Value | Use |
 |---|---|---|
-| `--bg` | `#0D0D0F` | Canvas behind everything in layout B |
-| `--grid-dot` | `#FFFFFF` @ 6–8% opacity | 24–32 px dot grid on the canvas (subtle vignette to black at edges) |
-| `--card` | `#1A1A1A` | Matte charcoal cards, badges, timelines |
-| `--card-stroke` | `#FFFFFF` @ 12% | 1 px card borders |
-| `--text` | `#FFFFFF` | Captions, headlines |
-| `--text-muted` | `#E5E5E5` / `#A3A3A3` | Italic serif accents, labels |
-| `--accent` | `#E53935` (range `#D32F2F`–`#FF3B30`) | THE accent: dots, underlines, highlight pills, glows |
-| `--good` | `#22C55E` | Positive state (green → red gradients for "losing X") |
-| `--warn` | `#F5A623` | Gold/amber, sparingly (chips, coins, money) |
+| bg | `#F4F4F4` | canvas |
+| grid | `rgba(0,0,0,0.055)` 1.5 px lines, 54 px squares | grid paper + soft white radial highlight + faint edge vignette |
+| card | `#FFFFFF`, 1px `rgba(0,0,0,0.09)`, shadow `0 24px 60px rgba(0,0,0,.14)` | cards, chips |
+| text | `#0A0A0A`; muted `#6B6B6B` | headlines, split-screen captions |
+| accent | `#D9381E` | pills, underline, step numbers, ₹/key numbers — the only accent |
+| good | `#16A34A` | positive pills ("Fog-Free") |
 
-**Light variant** (use for tool/product/AI tutorials, like the Claude reel):
-canvas `#F4F4F4` with light-grey grid-paper lines, black text `#000000`,
-white cards with soft drop shadow + grey border, accent stays red-orange
-`#D9381E`, hand-drawn black curved arrows as annotations.
-
-Rule: one accent colour per reel. Red glow (`box-shadow: 0 0 40px #E5393566`)
-behind hero graphics.
+Dark variant (only on request): bg `#0D0D0F` + 8% white dot grid, cards `#1A1A1A`,
+white text, accent `#E53935`, red glow behind hero graphics.
 
 ---
 
-## 3. Typography
+## 4. Layouts (`template/src/Reel.tsx`)
 
-| Role | Font | Weight / case | Size @1080w |
-|---|---|---|---|
-| Captions | **Inter** (alt: SF Pro Display, Neue Montreal) | Bold 700–800, lowercase/sentence case | 64–76 px |
-| Headline (top) | Inter Bold **+ one word in italic serif** | Title Case | 72–88 px |
-| Italic serif accent | **Instrument Serif Italic** (alt: Playfair Display Italic, Georgia Italic) | Regular italic | same size as headline, +5% |
-| Labels/badges | Inter SemiBold | Title Case | 28–36 px |
-| Big numbers/years | Inter ExtraBold | — | 140–200 px |
+### B — split, pop-out frame (signature)
+- Headline pinned top (y≈96), Inter 800 84px + one italic-serif word, 120×6 red underline.
+- Graphics zone y≈300–950 (scene layer scaled 0.88 from top-centre).
+- Caption (black Inter 800, 66px) at y≈985, just above the head.
+- **Frame:** `FRAME = {x:135, top:1180, w:810, r:44}`, runs off the bottom edge,
+  shadow `0 -6px 40px rgba(0,0,0,.18)`. Inside: original `cut.mp4`.
+- **Speaker:** `SPK = {k:0.75, top:894}` — same transform for the frame video and
+  the cutout so they align exactly. Cutout layer is clipped to `y < FRAME.top`,
+  so only the head above the edge shows (seamless). Tune `k`/`top` per footage:
+  head top ≈100 px above the frame, shoulders + chest visible inside. Narrow the
+  frame if the footage is tightly framed (frame width must be ≤ video width).
 
-Signature headline pattern: `How to make your` (Inter Bold) newline
-`*Storytelling* addictive` — the key noun in italic serif, often with a thin
-red underline (`#D9381E`, 4–6 px) under the sans part. Examples:
-"Best *Storytelling Hack*", "Claude Just *Changed* Social Media Forever".
-
-Fonts are installed here (`/usr/share/fonts/opentype/inter`). Fetch Instrument
-Serif from Google Fonts in the render project.
-
----
-
-## 4. Captions
-
-- **1–3 words per beat**, word-by-word, synced to the transcript.
-- Pure white, no stroke, no box, no emoji; optional soft shadow `0 2px 12px #0008`.
-- **Animation:** hard snap in — scale 0.85→1.0 over 3 frames, no motion blur. Out = cut.
-- **Position:**
-  - Layout B: centred, just **above the speaker card** (y ≈ 1170–1230 px).
-  - Layout A: centred, lower third (y ≈ 1350–1450 px), clear of the chin.
-- Keyword emphasis: same white, slightly larger (+10%) or italic serif word. Don't
-  rainbow-colour captions. At most 1 red word per sentence, and only for the
-  payoff word.
+### A — full screen
+- Original footage, `scale` 1.0 ↔ 1.15 alternating on hard cuts (origin 540,560).
+- Bottom gradient to 50% black; captions **white** 78px with shadow at y≈1400.
+- Optional red pill badge at top (y≈150) for credibility beats ("Khud Azmaya Hua").
 
 ---
 
-## 5. Layouts
+## 5. Typography
 
-### A. Full-screen talking head
-- Medium close-up, chest up, eyes at upper third.
-- Used for: hook delivery line, opinions, transitions, "here's the thing" beats, CTA ask.
-- **Punch-ins:** alternate 100% ↔ 115–120% scale every 1.5–3 s on emphasis
-  phrases (hard cut, no animated zoom). Never two consecutive cuts at the same scale.
+Inter (700/800/900) + **Instrument Serif Italic**. **Install fonts system-wide**
+(Inter is in `/usr/share/fonts`; copy InstrumentSerif-Italic.ttf to `~/.fonts`
+and `fc-cache -f`) and reference them by family name. Do **not** load fonts with
+FontFace + `delayRender` — it hung 3 renders in a row in this environment.
 
-### B. Split screen (the signature)
-- Canvas `--bg` + dot grid full-frame.
-- **Speaker card:** bottom ~35–40% of frame, ~94% width (x margin 32 px),
-  height ≈ 680–760 px, `border-radius: 28px`, 1 px `--card-stroke`, crop the
-  speaker chest-up inside it (face in upper half of the card).
-- **Headline** pinned at top (y ≈ 120–260 px), stays for the whole section.
-- **Graphic zone** between headline and caption (y ≈ 300–1120 px).
-- Switch A↔B with a hard cut + whoosh, or the speaker card springs from full
-  frame down into its slot (scale+translate, 10–12 frames, ease-out-back).
+Headline pattern: "₹1 Mein Bachao / *Lakhon* Ki Jaan", "Sardiyon Ki / *Asli* Problem".
 
 ---
 
-## 6. Graphics library (build these as reusable components)
+## 6. Graphics + footage library (`template/src/Graphics.tsx`)
 
-All enter with **spring scale 0.8→1.0 + 40 px slide-up, 8–12 frames**, many
-staggered 3–4 frames apart. Exits: fade+scale-down 6 frames, or push-slide.
+Entry: spring scale 0.8→1 + 40px slide-up, 8–12 frames, staggered 3–4 frames.
 
-1. **Framework steps** — numbered cards "Step 1 / Step 2 / Step 3" (`--card`,
-   radius 20, serif-italic step name, Inter label). Reveal one per spoken step.
-2. **Timeline** — horizontal line with year nodes (2021 → 2024 → 2026), dark
-   pill badges with 1 px border, red tracking dot that slides between nodes,
-   vertical stems to category badges. Pan the timeline as the story moves.
-3. **Retention / analytics card** — dark UI card with a line chart (retention
-   curve dropping), green→red gradient bar.
-4. **Phone / reel mockups** — 9:16 tiles, radius 16, drop shadow, playing real
-   example clips. Floating constellation or 3×3 grid popping in sequentially.
-5. **16:9 monitor card** — rounded frame showing a YouTube example with an
-   animated progress bar under it.
-6. **Diagram hero** — one central glowing shape per concept (loop/infinity,
-   funnel/cone, brain, A-vs-B diverging paths). Red neon stroke drawn on
-   (stroke-dashoffset), soft pulse glow.
-7. **Highlight pill** — red `#E53935` rounded rect with white italic-serif text
-   (e.g. "*Storytelling Hack*") dropped into the middle of a collage.
-8. **Document / analysis cards** — white or charcoal cards with bullet rows
-   that type/stagger in, connected by curved arrows to labels.
-9. **Big text slam** — single huge word/number (e.g. "2024") centre screen
-   with a bass hit.
-10. **CTA card** — grid of doc/PDF pages or the video thumbnail floating, plus
-    a red/white pill: `Comment "KEYWORD" To Get The Doc`.
+| Component | Use |
+|---|---|
+| `HookCard` | stock clip in tilted card + giant red "₹1"/number slam with white stroke |
+| `VideoScene` | stock clip in tilted white-bordered card (portrait 500×700 / landscape 900×520) + optional stat chip with hand-drawn arrow, optional red pill |
+| `StepMedia` | "STEP n OF 3" header card (red number, serif keyword) + that step's clip below; switches per step |
+| `MediaCard`, `Arrow`, `Pill`, `Mixed` | building blocks (arrow = black stroke drawn on) |
+| `Sachet`, `People`, `Title`, `Shield`, `FortyEight`, `OneShare`, `Cta` | drawn graphics for beats with no footage (product, "lakhon log", named-hack title, before/after illustration, big-number slam, share slam, CTA) |
 
-B-roll: real creator examples, screen recordings and 1–2 s pop-culture
-cutaways — always *inside* a rounded card, rarely full-bleed. Use only footage
-the user owns or supplies (or clearly licensed stock).
+Scene list lives in `data.ts` → `SCENES` (source-time based), plus `SHOTS`
+(layout + scale per cut), `HEADLINES`, `STEPS`, `BADGES`, `CAPTIONS`.
+`o(t)` maps source time → output time across the cuts; `f(t)` → frame.
+Scene `end` times must be **just before** a cut point (e.g. 25.18 not 25.19) or
+they map past the cut and vanish.
 
 ---
 
-## 7. Sound design
+## 7. Sound
 
-| Event | SFX | Level |
-|---|---|---|
-| Every layout switch / card entrance / slide | Short air whoosh | −18 dB |
-| Icon, caption-keyword, badge, timeline stop | Soft UI pop / click | −22 dB |
-| Big reveal, title lock, number slam, chart drop | Sub-bass impact / boom | −14 dB |
-| Grid/snapshot reveal | Camera shutter / snap | −20 dB |
-| Thematic | Literal foley (slot machine, cards…) | −20 dB |
-
-Music: continuous low dark-synth / lo-fi tech beat, ducked to **−28 to −32 dB
-under voice** (voice normalised to −14 LUFS integrated, peaks −1 dBTP).
-Light compression + de-ess on voice; high-pass 80 Hz.
+`scripts/sfx.py` synthesizes original SFX (no licensing): air whoosh on every
+shot/scene change (−0.12 s lead), UI pop on pills/steps, sub-bass hit on slams
+and the title/CTA, shutter on grid reveals. Voice: highpass 80 Hz → compressor
+3:1 → loudnorm. Mix → `alimiter` → loudnorm **−14 LUFS, TP −1**. Music only if
+the user supplies a cleared track (duck to −28…−32 dB under voice).
 
 ---
 
-## 8. Story & structure (edit the script to fit)
+## 8. Workflow
 
-1. **Hook (0–3 s):** claim + named concept. Patterns used:
-   - "The reason your videos ___ is because you're ___."
-   - "Here's how to make your ___ so ___ it's impossible to ___."
-   - "This is the best ___ hack for ___. It's called **{Named Framework}**."
-   Visual changes **3 times in the first 3 s** (title card → collage → speaker).
-2. **Name it:** "It's called ___" → italic-serif title card.
-3. **Problem/context** with a diagram or chart.
-4. **Steps 1–3/4**, one graphic per step, with a real example each.
-5. **Twist / payoff** — big text slam or diagram completion.
-6. **CTA (last 6–10 s):** layout A or CTA card → `Comment "WORD" to get the doc/video`.
+1. **Ingest:** `ffprobe`; copy the upload to the scratchpad; contact sheet of frames.
+2. **Transcribe:** `pip install faster-whisper`; `python3 -I scripts/transcribe.py audio16k.wav words.json`
+   (medium model, `language="hi"` + domain `initial_prompt` for Hindi; reads WAV via
+   numpy because faster-whisper's PyAV call breaks here).
+3. **Rough cut:** remove repeated lines, retakes, dead pauses. Snap every cut to an
+   RMS minimum within ±0.3 s. Build `cut.mp4` (1080×1920, CRF 16, GOP 15) with one
+   ffmpeg trim/concat. Record the cut map for `o(t)`.
+4. **Beat sheet:** fill `data.ts` (shots, headlines, scenes, steps, captions —
+   1–3 words, Hinglish, corrected by hand from the transcript).
+5. **B-roll:** `vidiq_find_broll` (free Pexels clips, 1 credit/query; Openverse and
+   Wikimedia were rate-limited here). Pick clips, check a thumbnail sheet, trim +
+   transcode each to ≤6 s, 720/1280-wide H.264 GOP 10 into `public/broll/`.
+   Avoid war/graphic imagery. **Collect photographer credits** for the caption.
+6. **Rotoscope:** `pip install "rembg[cpu]"`; `scripts/matte.py cut.mp4 masks`
+   (u2net_human_seg at 540×960, ~0.3 s/frame), then ffmpeg: masks → `tmix 1 2 1`
+   → upscale → erosion → gblur 1.2 → `alphamerge` → VP9 `yuva420p`
+   `speaker_alpha.webm`. Run in background (~15 min/min of video). Known
+   limit: wall leaks between motion-blurred fingers.
+7. **Preview stills (mandatory):** while matting runs, `scripts/still_cutouts.py`
+   makes cutout PNGs for just the preview frames; render stills with
+   `inputProps {preview:true}` (`stills.mjs`, scale 0.5); `scripts/sheets.py`
+   builds 3 labelled contact sheets (timestamp + beat). Send them, QC yourself
+   (caption/face overlaps, empty scenes, crop), iterate, **wait for "go"**.
+   Don't put `%` in drawtext labels.
+8. **Final render:** `npx remotion render src/index.ts Reel out/video_noaudio.mp4 --muted --codec=h264 --crf=18 --pixel-format=yuv420p --timeout=120000`
+   (background, ~12–15 min with the alpha layer). Freeze the cutout on its last
+   frame if it's 1–2 frames short. Mux `mix.wav` (AAC 192k, `+faststart`).
+9. **QC + deliver:** frame strip at hook/full-screen/step/CTA, `ebur128` ≈ −14 LUFS;
+   send the MP4 with `SendUserFile`; give the Pexels credit line; remind that the
+   container is temporary.
 
-Cut ruthlessly: remove all silences > 0.25 s, breaths, filler ("um", "so
-basically"), and retakes (keep the last good take).
-
----
-
-## 9. Workflow when the user hands over a raw reel
-
-1. **Ingest** — `ffprobe` the file (res, fps, duration, rotation). Copy to the
-   scratchpad; never modify the original.
-2. **Transcribe with word timestamps** — `pip install faster-whisper` (model
-   `small` or `medium`, `word_timestamps=True`) → `words.json`.
-3. **Rough cut** — build an EDL from the transcript: drop silences > 0.25 s
-   (`ffmpeg silencedetect=noise=-35dB:d=0.25`), fillers and retakes. Show the
-   user the proposed cut list (kept vs. removed lines) before rendering if the
-   cut is aggressive.
-4. **Beat sheet** — map the cut transcript to the structure in §8. For each
-   beat choose: layout A/B, punch-in scale, headline, graphic from §6, SFX.
-   Write it to `beats.json` and summarise it to the user.
-5. **Build** in **Remotion** (load `remotion:remotion-best-practices`, and
-   `remotion:remotion-captions` for word captions): composition 1080×1920;
-   components `DotGridBg`, `SpeakerCard`, `Headline`, `Caption`, `StepCard`,
-   `Timeline`, `HighlightPill`, `BigText`, `CTA`. Tokens from §2–3 in one theme file.
-6. **Audio** — voice chain + ducked music + SFX placed on beat events (§7).
-   Mix in ffmpeg or Remotion `<Audio>`. Ask the user for a music track (or
-   use a royalty-free one they approve).
-7. **Render** H.264, CRF 18, `yuv420p`, AAC 192k, `+faststart`, 1080×1920.
-8. **QC** — grab stills at hook, each step and CTA (Playwright/ffmpeg frames
-   at deviceScaleFactor 1), check: captions never overlap the face or card
-   edge; nothing static > 2.5 s; 3 changes in first 3 s; loudness −14 LUFS.
-   Then deliver the MP4 + a short changelog of the edit decisions.
-
-### Things to ask the user (only if not already given)
-- The CTA keyword ("Comment ___") and what they're giving away.
-- Dark (default) or light variant.
-- Any B-roll/examples/screenshots they want shown; brand accent colour if not red.
+### Ask only if not given
+CTA type (share vs "Comment KEYWORD"), music track, any own B-roll/screens,
+caption script (Hinglish vs Devanagari), exact wording of unclear words.
 
 ---
 
-## 10. Quick checklist
-- [ ] Dark dot-grid canvas, speaker in rounded bottom card for ~60% of runtime
-- [ ] Headline = Inter Bold + one italic-serif word, top of frame
-- [ ] White Inter Bold captions, 1–3 words, snap-in, above the card
-- [ ] Single red accent; glow behind hero graphic
-- [ ] One graphic per idea/step, spring-in animations, staggered
-- [ ] Punch-ins 100↔115% on full-screen shots
-- [ ] Whoosh on every move, pop on every element, bass on reveals, ducked music
-- [ ] Hook changes 3× in 3 s; "It's called ___" naming beat; Comment-keyword CTA
+## 9. Checklist
+- [ ] Light grid canvas; red accent only; white cards with soft shadows
+- [ ] Split screens: rounded real-background frame, head pops out above, caption above head
+- [ ] Full screens: original footage, 100↔115% punch-ins, white captions low
+- [ ] Real stock footage on real-world beats, credits collected
+- [ ] Hook changes 3× in 3 s; "Ise kehte hain ___" naming beat; steps with footage; CTA
+- [ ] Whoosh/pop/bass on events; −14 LUFS
+- [ ] Preview sheets approved before final render
