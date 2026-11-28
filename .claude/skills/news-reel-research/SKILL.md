@@ -91,3 +91,5 @@ Finish with a short chat summary: number of beats, claims verified/flagged (list
 ## If the user also wants the edit
 
 The pack feeds directly into the edit. Follow `references/style-guide.md` for layout, cards, highlighter timing, pacing and audio. Build the edit only after the user has seen the fact-check, so they can re-record or drop flagged lines first.
+
+**Always show preview still frames before any final render.** Render stills at each beat (one contact sheet plus a few full-size frames), send them to the user, and wait for their go-ahead. Never start the final render without that approval: the user wants to check every layout, card and title first.
