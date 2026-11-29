@@ -93,7 +93,7 @@ range → scale → objection removal → CTA.
 | Transition | When | Rule |
 |---|---|---|
 | Hard cut | A↔B layout switches, montage swaps | **MUST** default |
-| Shrink-to-frame | once, at the hook (A → B) | **REC** 10–14 frames, ease-out |
+| Morph full frame → card | once, at the hook (A → B) | **MUST** 18 frames, easeInOutCubic; spec in `morph-transition.md` |
 | Fade-through-canvas | between unrelated graphics in B | **REC** 4–6 frames out, next springs in |
 | Spring-in | every new card/pill/word | **MUST** |
 | Push-in/scroll | screenshots/screen recordings | **REC** 3–8% over the hold |

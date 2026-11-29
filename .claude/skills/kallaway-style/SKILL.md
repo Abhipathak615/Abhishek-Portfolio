@@ -22,6 +22,7 @@ stock B-roll, original full-screen footage).
 | Rules, layouts, pacing, B-roll, colour, transitions, caps on effects | `references/editing-style-guide.md` (always, first) |
 | Caption/headline/number type specs | `references/typography-guide.md` |
 | Animation recipes (Remotion + After Effects + Premiere) | `references/motion-graphics-guide.md` |
+| The hook morph (full frame → bottom card), frame data + rebuild | `references/morph-transition.md` |
 | Voice chain, music, SFX map | `references/sound-design-guide.md` |
 | Story spine, script analysis, blueprint format, AI prompts | `references/storytelling-guide.md` |
 | Evidence, shot-by-shot of the reference | `assets/style-reference-notes.md` |
@@ -45,7 +46,8 @@ stock B-roll, original full-screen footage).
 - B ≈ 60–80% of runtime; A on hook line, pain, opinions, objections, CTA.
 - Visual changes land within ±3 frames of the triggering word.
 - One accent colour; one italic word per headline; ≤1 emphasis word per caption line.
-- Hard cuts between layouts; spring-in for new elements; fade-to-canvas between
+- Open with the **full-frame → card morph** once (18 f, easeInOutCubic); after that,
+  hard cuts between layouts; spring-in for new elements; fade-to-canvas between
   unrelated graphics. No whips/glitches/spins/light leaks.
 - Trim dead air, repeats, retakes; −14 LUFS final.
 
