@@ -1,6 +1,6 @@
 ---
 name: sketch-editing-skill
-description: "Sketch editing skill. Edit a talking-head short in My Sketch, a video style made in Style Studio Plus. Reads word timings (or makes them), plans every shot, caption and join by My Sketch's rules (split screen and full frame), builds the scenes in Remotion, reviews stills and renders a 1080x1920 MP4. Use when asked to edit, plan, caption or render a video in My Sketch, or to add My Sketch's graphics, captions or transitions to a talking-head video."
+description: "Sketch editing skill: the default for ANY video editing request from this user. Edit a talking-head short in My Sketch, a video style made in Style Studio Plus. Reads word timings (or makes them), plans every shot, caption and join by My Sketch's rules (split screen and full frame), builds the scenes in Remotion, reviews stills and renders a 1080x1920 MP4. Use when asked to edit, plan, caption or render a video in My Sketch, or to add My Sketch's graphics, captions or transitions to a talking-head video."
 ---
 
 # My Sketch: editing skill
