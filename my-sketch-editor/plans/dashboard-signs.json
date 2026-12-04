@@ -1,0 +1,625 @@
+{
+ "style": "my-sketch",
+ "hero": "win",
+ "video": "footage/main.mp4",
+ "shoot": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "track": "track.json",
+  "eyeTarget": 610,
+  "scale": 1.25,
+  "audio": true
+ },
+ "shots": [
+  {
+   "beat": "hook",
+   "roll": "A",
+   "scene": "title",
+   "t": [
+    0,
+    3.94
+   ],
+   "frames": 118,
+   "props": {
+    "lead": "साथियों, सावधान हो जाइए",
+    "lines": [
+     [
+      {
+       "t": "METER"
+      }
+     ],
+     [
+      {
+       "t": "SIGNS",
+       "hero": true
+      }
+     ]
+    ],
+    "sizes": [
+     260,
+     260
+    ]
+   },
+   "reveal": {
+    "lead": 0,
+    "lines.0.w0": 63,
+    "lines.1.w0": 92
+   },
+   "from": 0
+  },
+  {
+   "beat": "point",
+   "roll": "A",
+   "scene": "talk",
+   "t": [
+    3.94,
+    5.18
+   ],
+   "frames": 37,
+   "props": {
+    "layout": "full"
+   }
+  },
+  {
+   "beat": "item",
+   "roll": "B",
+   "scene": "list",
+   "t": [
+    5.18,
+    9.16
+   ],
+   "frames": 120,
+   "props": {
+    "index": 1,
+    "of": 5,
+    "kind": "Sign",
+    "name": "Engine Oil",
+    "image": {
+     "src": "broll/oil.jpg",
+     "w": 734,
+     "h": 413,
+     "focus": [
+      400,
+      205
+     ],
+     "zoom": 1,
+     "circle": [
+      444,
+      215,
+      300,
+      140
+     ]
+    },
+    "facts": [
+     {
+      "k": "ऑयल",
+      "v": "कम",
+      "win": true
+     }
+    ]
+   },
+   "reveal": {
+    "image": 0,
+    "name": 73,
+    "facts.0": 84
+   },
+   "in": "wipe"
+  },
+  {
+   "beat": "point",
+   "roll": "B",
+   "scene": "broll",
+   "t": [
+    9.16,
+    10.54
+   ],
+   "frames": 41,
+   "props": {
+    "src": "broll/dash.mp4",
+    "clipFrom": 30,
+    "crop": [
+     360,
+     700,
+     660
+    ],
+    "srcW": 720,
+    "srcH": 1280
+   }
+  },
+  {
+   "beat": "payoff",
+   "roll": "A",
+   "scene": "doodle",
+   "t": [
+    10.54,
+    13.6
+   ],
+   "frames": 92,
+   "props": {
+    "note": "गाड़ी *सीज़*",
+    "side": "right",
+    "from": 2
+   }
+  },
+  {
+   "beat": "item",
+   "roll": "B",
+   "scene": "list",
+   "t": [
+    13.6,
+    17.42
+   ],
+   "frames": 115,
+   "props": {
+    "index": 2,
+    "of": 5,
+    "kind": "Sign",
+    "name": "Thermometer",
+    "image": {
+     "src": "broll/temp.jpg",
+     "w": 736,
+     "h": 494,
+     "focus": [
+      330,
+      225
+     ],
+     "zoom": 1,
+     "circle": [
+      444,
+      215,
+      250,
+      190
+     ]
+    },
+    "facts": [
+     {
+      "k": "इंजन",
+      "v": "Heat",
+      "win": true
+     }
+    ]
+   },
+   "reveal": {
+    "image": 0,
+    "name": 3,
+    "facts.0": 70
+   }
+  },
+  {
+   "beat": "point",
+   "roll": "A",
+   "scene": "talk",
+   "t": [
+    17.42,
+    20.74
+   ],
+   "frames": 99,
+   "props": {
+    "layout": "full",
+    "punches": [
+     17,
+     39,
+     55
+    ]
+   }
+  },
+  {
+   "beat": "item",
+   "roll": "B",
+   "scene": "list",
+   "t": [
+    20.74,
+    24.12
+   ],
+   "frames": 102,
+   "props": {
+    "index": 3,
+    "of": 5,
+    "kind": "Sign",
+    "name": "Battery",
+    "image": {
+     "src": "broll/battery.jpg",
+     "w": 728,
+     "h": 601,
+     "focus": [
+      370,
+      285
+     ],
+     "zoom": 1,
+     "circle": [
+      444,
+      215,
+      300,
+      175
+     ]
+    },
+    "facts": [
+     {
+      "k": "चार्जिंग",
+      "v": "Problem",
+      "win": true
+     }
+    ]
+   },
+   "reveal": {
+    "image": 0,
+    "name": 3,
+    "facts.0": 46
+   }
+  },
+  {
+   "beat": "point",
+   "roll": "A",
+   "scene": "talk",
+   "t": [
+    24.12,
+    27.44
+   ],
+   "frames": 99,
+   "props": {
+    "layout": "full",
+    "punches": [
+     48,
+     73
+    ]
+   }
+  },
+  {
+   "beat": "item",
+   "roll": "B",
+   "scene": "list",
+   "t": [
+    27.44,
+    31.2
+   ],
+   "frames": 113,
+   "props": {
+    "index": 4,
+    "of": 5,
+    "kind": "Sign",
+    "name": "Helicopter",
+    "image": {
+     "src": "broll/all.jpg",
+     "w": 736,
+     "h": 490,
+     "focus": [
+      270,
+      148
+     ],
+     "zoom": 1.95,
+     "circle": [
+      444,
+      215,
+      250,
+      180
+     ]
+    },
+    "facts": [
+     {
+      "k": "इंजन में",
+      "v": "Problem",
+      "win": true
+     }
+    ]
+   },
+   "reveal": {
+    "image": 0,
+    "name": 3,
+    "facts.0": 64
+   },
+   "in": "wipe"
+  },
+  {
+   "beat": "point",
+   "roll": "A",
+   "scene": "doodle",
+   "t": [
+    31.2,
+    34.76
+   ],
+   "frames": 107,
+   "props": {
+    "note": "ज़्यादा *नहीं*",
+    "side": "right",
+    "from": 23
+   }
+  },
+  {
+   "beat": "point",
+   "roll": "A",
+   "scene": "talk",
+   "t": [
+    34.76,
+    35.8
+   ],
+   "frames": 31,
+   "props": {
+    "layout": "full"
+   }
+  },
+  {
+   "beat": "item",
+   "roll": "B",
+   "scene": "list",
+   "t": [
+    35.8,
+    39.0
+   ],
+   "frames": 96,
+   "props": {
+    "index": 5,
+    "of": 5,
+    "kind": "Sign",
+    "name": "Wrench",
+    "image": {
+     "src": "broll/service.jpg",
+     "w": 420,
+     "h": 200,
+     "focus": [
+      228,
+      105
+     ],
+     "zoom": 1,
+     "circle": [
+      444,
+      215,
+      250,
+      200
+     ]
+    },
+    "facts": [
+     {
+      "k": "गाड़ी",
+      "v": "Service",
+      "win": true
+     }
+    ]
+   },
+   "reveal": {
+    "image": 0,
+    "name": 3,
+    "facts.0": 55
+   }
+  },
+  {
+   "beat": "point",
+   "roll": "A",
+   "scene": "talk",
+   "t": [
+    39.0,
+    41.46
+   ],
+   "frames": 74,
+   "props": {
+    "layout": "full",
+    "punches": [
+     0,
+     24
+    ]
+   }
+  },
+  {
+   "beat": "end",
+   "roll": "A",
+   "scene": "doodle",
+   "t": [
+    41.46,
+    45.5
+   ],
+   "frames": 121,
+   "props": {
+    "note": "दोस्तों को *शेयर*",
+    "side": "right",
+    "from": 2
+   }
+  }
+ ],
+ "captions": [
+  {
+   "from": 0,
+   "to": 38,
+   "text": "साथियों, *सावधान* हो जाइए"
+  },
+  {
+   "from": 38,
+   "to": 63,
+   "text": "अगर आपकी गाड़ी के"
+  },
+  {
+   "from": 63,
+   "to": 78,
+   "text": "*मीटर* में भी"
+  },
+  {
+   "from": 78,
+   "to": 99,
+   "text": "इस तरह के साइन"
+  },
+  {
+   "from": 99,
+   "to": 118,
+   "text": "दिखाई दे रहे हैं"
+  },
+  {
+   "from": 118,
+   "to": 149,
+   "text": "अगर यह *अलादीन*"
+  },
+  {
+   "from": 149,
+   "to": 187,
+   "text": "जैसा चिराग दिखाई दे रहा है"
+  },
+  {
+   "from": 187,
+   "to": 228,
+   "text": "तो इसका मतलब आपकी गाड़ी का"
+  },
+  {
+   "from": 228,
+   "to": 260,
+   "text": "इंजन *ऑयल* कम हो गया है"
+  },
+  {
+   "from": 260,
+   "to": 308,
+   "text": "ऐसी कंडीशन में आपकी"
+  },
+  {
+   "from": 308,
+   "to": 346,
+   "text": "गाड़ी *सीज़* हो सकती है"
+  },
+  {
+   "from": 346,
+   "to": 385,
+   "text": "इंजन *फट* सकता है"
+  },
+  {
+   "from": 385,
+   "to": 408,
+   "text": "अगर इस तरह का"
+  },
+  {
+   "from": 408,
+   "to": 439,
+   "text": "*थर्मामीटर* जैसा निशान"
+  },
+  {
+   "from": 439,
+   "to": 471,
+   "text": "दिखाई दे रहा है तो आपका"
+  },
+  {
+   "from": 471,
+   "to": 503,
+   "text": "इंजन *हीट* हो गया है"
+  },
+  {
+   "from": 503,
+   "to": 540,
+   "text": "गाड़ी को कुछ समय के लिए"
+  },
+  {
+   "from": 540,
+   "to": 562,
+   "text": "*बंद* कर दीजिए"
+  },
+  {
+   "from": 562,
+   "to": 600,
+   "text": "और इंजन को *ठंडा* होने दीजिए"
+  },
+  {
+   "from": 600,
+   "to": 637,
+   "text": "अगर इस तरह की *बैटरी* का"
+  },
+  {
+   "from": 637,
+   "to": 668,
+   "text": "साइन दिखाई दे रहा है तो"
+  },
+  {
+   "from": 668,
+   "to": 700,
+   "text": "*चार्जिंग* में प्रॉब्लम है"
+  },
+  {
+   "from": 700,
+   "to": 736,
+   "text": "अगर गाड़ी बंद हो जाएगी"
+  },
+  {
+   "from": 736,
+   "to": 763,
+   "text": "तो *स्टार्ट* होने में"
+  },
+  {
+   "from": 763,
+   "to": 797,
+   "text": "बहुत *दिक्कत* हो सकती है"
+  },
+  {
+   "from": 797,
+   "to": 823,
+   "text": "अगर इस तरह का"
+  },
+  {
+   "from": 823,
+   "to": 853,
+   "text": "*हेलीकॉप्टर* जैसा साइन"
+  },
+  {
+   "from": 853,
+   "to": 877,
+   "text": "दिखाई दे रहा है तो"
+  },
+  {
+   "from": 877,
+   "to": 914,
+   "text": "इंजन में *प्रॉब्लम* हो गई है"
+  },
+  {
+   "from": 914,
+   "to": 959,
+   "text": "ऐसे में आपको *एक्सीलेटर*"
+  },
+  {
+   "from": 959,
+   "to": 991,
+   "text": "ज़्यादा *नहीं* देना है"
+  },
+  {
+   "from": 991,
+   "to": 1043,
+   "text": "अन्यथा गाड़ी *सीज़* हो सकती है"
+  },
+  {
+   "from": 1043,
+   "to": 1074,
+   "text": "और अगर इस तरह की"
+  },
+  {
+   "from": 1074,
+   "to": 1092,
+   "text": "*रिंच* का साइन"
+  },
+  {
+   "from": 1092,
+   "to": 1114,
+   "text": "दिखाई दे रहा है तो"
+  },
+  {
+   "from": 1114,
+   "to": 1157,
+   "text": "आपकी गाड़ी *सर्विस* मांग रही है"
+  },
+  {
+   "from": 1157,
+   "to": 1194,
+   "text": "*जल्दी* से सर्विस करा लीजिए"
+  },
+  {
+   "from": 1194,
+   "to": 1228,
+   "text": "और इस वीडियो को अपने"
+  },
+  {
+   "from": 1228,
+   "to": 1268,
+   "text": "*दोस्तों* तक शेयर कर दीजिए"
+  },
+  {
+   "from": 1268,
+   "to": 1309,
+   "text": "जिससे कि किसी को भी"
+  },
+  {
+   "from": 1309,
+   "to": 1365,
+   "text": "*समस्या* का सामना नहीं करना पड़े"
+  }
+ ]
+}
