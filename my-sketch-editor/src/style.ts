@@ -1,4 +1,4 @@
-import { Easing } from "remotion";
+import { continueRender, delayRender, Easing } from "remotion";
 import { loadFont as loadAnton } from "@remotion/google-fonts/Anton";
 import { loadFont as loadCaveat } from "@remotion/google-fonts/Caveat";
 import { loadFont as loadKalam } from "@remotion/google-fonts/Kalam";
@@ -13,6 +13,27 @@ export const S = pack;
 const anton = loadAnton("normal", { weights: ["400"], subsets: ["latin"] });
 const caveat = loadCaveat("normal", { weights: ["400"], subsets: ["latin"] });
 const kalam = loadKalam("normal", { weights: ["400", "700"], subsets: ["latin", "devanagari"] });
+
+// Hold every frame until all faces, weights and scripts are really loaded (a lazily fetched
+// weight or subset otherwise draws as invisible text on some frames of a parallel render).
+const fontHandle = delayRender("fonts", { timeoutInMilliseconds: 60000 });
+Promise.all([
+  anton.waitUntilDone(),
+  caveat.waitUntilDone(),
+  kalam.waitUntilDone(),
+  ...["400", "700"].flatMap((w) => [
+    document.fonts.load(`${w} 60px "${kalam.fontFamily}"`, "Aa"),
+    document.fonts.load(`${w} 60px "${kalam.fontFamily}"`, "अआ"),
+  ]),
+  document.fonts.load(`400 60px "${anton.fontFamily}"`, "Aa"),
+  document.fonts.load(`400 60px "${caveat.fontFamily}"`, "Aa"),
+])
+  .then(() => document.fonts.ready)
+  .then(() => continueRender(fontHandle))
+  .catch((e) => {
+    console.error(e);
+    continueRender(fontHandle);
+  });
 
 export const FONT = {
   display: `${anton.fontFamily}, ${kalam.fontFamily}, sans-serif`,

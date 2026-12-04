@@ -120,7 +120,6 @@ const Captions: React.FC<{ plan: Plan; starts: number[] }> = ({ plan, starts }) 
             textAlign: "center",
             color: light ? S.subtitles.colour.light : S.subtitles.colour.dark,
             background: onBand ? "rgba(31,35,40,0.82)" : light ? S.subtitles.backing.light : "rgba(20,22,26,0.42)",
-            backdropFilter: "blur(10px)",
             textShadow: light ? undefined : S.subtitles.shadow.dark,
             border: light ? `2px solid rgba(31,35,40,0.12)` : "1.5px solid rgba(255,255,255,0.22)",
           }}
