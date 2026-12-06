@@ -10,6 +10,8 @@ export type Ctx = {
   scale: number; // x cover
   eyeTarget: number;
   hero: string;
+  srcW?: number;
+  srcH?: number;
 };
 export const PlanCtx = createContext<Ctx | null>(null);
 export const usePlan = () => useContext(PlanCtx)!;
@@ -29,8 +31,8 @@ export const faceAt = (c: Ctx, reelFrame: number) => {
 
 // Face-locked framing for a box (w x h) on screen.
 export const lockFor = (c: Ctx, reelFrame: number, w: number, h: number, eyeY: number) => {
-  const srcW = 1080;
-  const srcH = 1920;
+  const srcW = c.srcW ?? 1080;
+  const srcH = c.srcH ?? 1920;
   const cover = Math.max(w / srcW, h / srcH);
   const s = cover * c.scale;
   const face = faceAt(c, reelFrame);
@@ -72,7 +74,7 @@ export const Footage: React.FC<{
           src={staticFile(c.video)}
           muted
           trimBefore={start + c.from}
-          style={{ position: "absolute", left: L.tx, top: L.ty, width: 1080 * L.s, height: 1920 * L.s, maxWidth: "none" }}
+          style={{ position: "absolute", left: L.tx, top: L.ty, width: (c.srcW ?? 1080) * L.s, height: (c.srcH ?? 1920) * L.s, maxWidth: "none" }}
         />
       </div>
     </div>
