@@ -1,0 +1,990 @@
+{
+ "style": "my-sketch",
+ "hero": "pink",
+ "aroll": {
+  "src": "upsc/aroll_cut.mp4",
+  "srcW": 720,
+  "srcH": 1280,
+  "track": "upsc/track_cut.json",
+  "scale": 1.1,
+  "eyeY": 330,
+  "punches": [
+   188,
+   218,
+   536,
+   577,
+   656,
+   686,
+   862,
+   959,
+   1076,
+   1113,
+   1265,
+   1299,
+   1326,
+   1351,
+   1647,
+   1669,
+   1730,
+   1779,
+   2048
+  ]
+ },
+ "shots": [
+  {
+   "kind": "clip",
+   "beat": "hook",
+   "t": [
+    0.0,
+    3.03
+   ],
+   "frames": 91,
+   "props": {
+    "src": "upsc/student_exan_hall.mp4",
+    "srcW": 720,
+    "srcH": 1280,
+    "at": 0.5
+   }
+  },
+  {
+   "kind": "clip",
+   "beat": "",
+   "t": [
+    3.03,
+    5.07
+   ],
+   "frames": 61,
+   "props": {
+    "src": "upsc/student_studying.mp4",
+    "srcW": 720,
+    "srcH": 1280,
+    "at": 0.0
+   }
+  },
+  {
+   "kind": "title",
+   "beat": "",
+   "t": [
+    5.07,
+    7.27
+   ],
+   "frames": 66,
+   "props": {
+    "lines": [
+     {
+      "words": [
+       {
+        "t": "Ek"
+       },
+       {
+        "t": "Saal"
+       },
+       {
+        "t": "ki"
+       }
+      ],
+      "size": 200
+     },
+     {
+      "words": [
+       {
+        "t": "Keemat",
+        "hero": true
+       }
+      ],
+      "size": 260
+     }
+    ]
+   },
+   "reveal": {
+    "lines.0.w0": 18,
+    "lines.0.w1": 23,
+    "lines.0.w2": 30,
+    "lines.1.w0": 36
+   }
+  },
+  {
+   "kind": "sketch",
+   "beat": "",
+   "t": [
+    7.27,
+    10.77
+   ],
+   "frames": 105,
+   "props": {
+    "items": [
+     {
+      "art": "father",
+      "label": "Gaon mein pita"
+     },
+     {
+      "art": "field",
+      "label": "Kheti ki kamai"
+     },
+     {
+      "art": "room",
+      "label": "Kamre ka kiraya"
+     }
+    ],
+    "arrows": [
+     {
+      "from": 1,
+      "to": 2
+     }
+    ]
+   },
+   "reveal": {
+    "items.0": 0,
+    "items.1": 24,
+    "items.2": 58
+   }
+  },
+  {
+   "kind": "sketch",
+   "beat": "",
+   "t": [
+    10.77,
+    13.73
+   ],
+   "frames": 89,
+   "props": {
+    "items": [
+     {
+      "art": "mother",
+      "label": "Maa"
+     },
+     {
+      "art": "cut",
+      "label": "Kharchon mein katauti"
+     },
+     {
+      "art": "books",
+      "label": "Kitaabein"
+     }
+    ],
+    "arrows": [
+     {
+      "from": 1,
+      "to": 2
+     }
+    ]
+   },
+   "reveal": {
+    "items.0": 0,
+    "items.1": 33,
+    "items.2": 57
+   }
+  },
+  {
+   "kind": "clip",
+   "beat": "",
+   "t": [
+    13.73,
+    15.57
+   ],
+   "frames": 55,
+   "props": {
+    "src": "upsc/exam_hall.mp4",
+    "srcW": 720,
+    "srcH": 1280,
+    "at": 10.0
+   }
+  },
+  {
+   "kind": "title",
+   "beat": "",
+   "t": [
+    15.57,
+    19.23
+   ],
+   "frames": 110,
+   "props": {
+    "lines": [
+     {
+      "words": [
+       {
+        "t": "Tareekh"
+       }
+      ],
+      "size": 220,
+      "strike": true
+     },
+     {
+      "words": [
+       {
+        "t": "Intezaar",
+        "hero": true
+       }
+      ],
+      "size": 220
+     }
+    ]
+   },
+   "reveal": {
+    "lines.0.w0": 6,
+    "lines.0.strike": 27,
+    "lines.1.w0": 69
+   }
+  },
+  {
+   "kind": "news",
+   "beat": "news",
+   "t": [
+    19.23,
+    22.87
+   ],
+   "frames": 109,
+   "props": {
+    "outlet": "Outlook India",
+    "domain": "outlookindia.com",
+    "headline": "UPPSC To Hold PCS-2026 Pre As Scheduled Amid Students’ [[Protest Over Reservation Rules]]"
+   },
+   "reveal": {
+    "card": 0,
+    "headline": 26,
+    "highlight": 55
+   }
+  },
+  {
+   "kind": "clip",
+   "beat": "",
+   "t": [
+    22.87,
+    24.23
+   ],
+   "frames": 41,
+   "props": {
+    "src": "upsc/protest_3.mp4",
+    "srcW": 720,
+    "srcH": 1280,
+    "at": 2.0,
+    "focusY": 1.0,
+    "zoom": 1.25
+   }
+  },
+  {
+   "kind": "clip",
+   "beat": "",
+   "t": [
+    24.23,
+    25.4
+   ],
+   "frames": 35,
+   "props": {
+    "src": "upsc/protest_1.mp4",
+    "srcW": 720,
+    "srcH": 1280,
+    "at": 4.0
+   }
+  },
+  {
+   "kind": "title",
+   "beat": "",
+   "t": [
+    25.4,
+    28.2
+   ],
+   "frames": 84,
+   "props": {
+    "lines": [
+     {
+      "words": [
+       {
+        "t": "Akhilesh"
+       },
+       {
+        "t": "Yadav"
+       }
+      ],
+      "size": 118
+     },
+     {
+      "words": [
+       {
+        "t": "ya"
+       },
+       {
+        "t": "koi"
+       },
+       {
+        "t": "anya"
+       },
+       {
+        "t": "neta"
+       }
+      ],
+      "size": 92
+     }
+    ],
+    "photo": {
+     "src": "upsc/akhilesh.jpg",
+     "w": 600,
+     "h": 400,
+     "focusY": 0.25
+    }
+   },
+   "reveal": {
+    "lines.0.w0": 0,
+    "lines.0.w1": 11,
+    "lines.1.w0": 29,
+    "lines.1.w1": 36,
+    "lines.1.w2": 41,
+    "lines.1.w3": 49
+   }
+  },
+  {
+   "kind": "title",
+   "beat": "",
+   "t": [
+    28.2,
+    31.97
+   ],
+   "frames": 113,
+   "props": {
+    "lines": [
+     {
+      "words": [
+       {
+        "t": "Rajneeti"
+       }
+      ],
+      "size": 220,
+      "strike": true
+     },
+     {
+      "words": [
+       {
+        "t": "Vyavastha",
+        "hero": true
+       }
+      ],
+      "size": 220
+     },
+     {
+      "words": [
+       {
+        "t": "Sudhaar"
+       }
+      ],
+      "size": 150
+     }
+    ]
+   },
+   "reveal": {
+    "lines.0.w0": 16,
+    "lines.0.strike": 32,
+    "lines.1.w0": 57,
+    "lines.2.w0": 70
+   }
+  },
+  {
+   "kind": "clip",
+   "beat": "",
+   "t": [
+    31.97,
+    33.17
+   ],
+   "frames": 36,
+   "props": {
+    "src": "upsc/yogi.mp4",
+    "srcW": 720,
+    "srcH": 1280,
+    "at": 6.0,
+    "focusY": 0.4
+   }
+  },
+  {
+   "kind": "news",
+   "beat": "news",
+   "t": [
+    33.17,
+    37.1
+   ],
+   "frames": 118,
+   "props": {
+    "outlet": "Scroll",
+    "domain": "scroll.in",
+    "headline": "Uttar Pradesh passes ordinance against [[question paper leaks]]",
+    "extra": {
+     "label": "Law · indiacode.nic.in",
+     "text": "The Uttar Pradesh Public Examination (Prevention of Unfair Means) Act, 2024"
+    }
+   },
+   "reveal": {
+    "card": 0,
+    "headline": 0,
+    "highlight": 29,
+    "extra": 92
+   }
+  },
+  {
+   "kind": "rows",
+   "beat": "",
+   "t": [
+    37.1,
+    43.3
+   ],
+   "frames": 186,
+   "props": {
+    "title": "Ab zaroori",
+    "rows": [
+     {
+      "t": "Pariksha samay par"
+     },
+     {
+      "t": "Aarakshan niyamon ka paalan"
+     },
+     {
+      "t": "Bina bhedbhav naukri",
+      "win": true
+     }
+    ]
+   },
+   "reveal": {
+    "title": 0,
+    "rows.0": 24,
+    "rows.1": 56,
+    "rows.2": 146
+   }
+  },
+  {
+   "kind": "news",
+   "beat": "news",
+   "t": [
+    43.3,
+    47.13
+   ],
+   "frames": 115,
+   "props": {
+    "outlet": "Shiksha",
+    "domain": "shiksha.com",
+    "headline": "UPPSC PCS Prelims 2026 Exam Date Remains Unchanged; Allahabad High Court Refuses to Stay [[Dec 6 Exam]]"
+   },
+   "reveal": {
+    "card": 0,
+    "headline": 0,
+    "highlight": 27
+   }
+  },
+  {
+   "kind": "clip",
+   "beat": "",
+   "t": [
+    47.13,
+    49.5
+   ],
+   "frames": 71,
+   "props": {
+    "src": "upsc/student_exan_hall.mp4",
+    "srcW": 720,
+    "srcH": 1280,
+    "at": 4.0
+   }
+  },
+  {
+   "kind": "clip",
+   "beat": "",
+   "t": [
+    49.5,
+    51.43
+   ],
+   "frames": 58,
+   "props": {
+    "src": "upsc/protest_2.mp4",
+    "srcW": 1280,
+    "srcH": 720,
+    "at": 3.0
+   }
+  },
+  {
+   "kind": "clip",
+   "beat": "",
+   "t": [
+    51.43,
+    52.47
+   ],
+   "frames": 31,
+   "props": {
+    "src": "upsc/yogi_2.mp4",
+    "srcW": 720,
+    "srcH": 1280,
+    "at": 4.5,
+    "focusY": 0.45
+   }
+  },
+  {
+   "kind": "rows",
+   "beat": "",
+   "t": [
+    52.47,
+    55.63
+   ],
+   "frames": 95,
+   "props": {
+    "rows": [
+     {
+      "icon": "user",
+      "k": "Netaon ke liye",
+      "t": "Agla chunav"
+     },
+     {
+      "icon": "book",
+      "k": "Aapke liye",
+      "t": "Agli pariksha",
+      "win": true
+     }
+    ]
+   },
+   "reveal": {
+    "rows.0": 0,
+    "rows.1": 73
+   }
+  },
+  {
+   "kind": "clip",
+   "beat": "",
+   "t": [
+    55.63,
+    57.67
+   ],
+   "frames": 61,
+   "props": {
+    "src": "upsc/student_studying.mp4",
+    "srcW": 720,
+    "srcH": 1280,
+    "at": 4.0
+   }
+  },
+  {
+   "kind": "title",
+   "beat": "",
+   "t": [
+    57.67,
+    59.3
+   ],
+   "frames": 49,
+   "props": {
+    "lines": [
+     {
+      "words": [
+       {
+        "t": "Aatmavishwas",
+        "hero": true
+       }
+      ],
+      "size": 170
+     },
+     {
+      "words": [
+       {
+        "t": "se"
+       },
+       {
+        "t": "pariksha"
+       },
+       {
+        "t": "dijiye"
+       }
+      ],
+      "size": 120
+     }
+    ]
+   },
+   "reveal": {
+    "lines.0.w0": 0,
+    "lines.1.w0": 22,
+    "lines.1.w1": 28,
+    "lines.1.w2": 40
+   }
+  },
+  {
+   "kind": "clip",
+   "beat": "",
+   "t": [
+    59.3,
+    61.53
+   ],
+   "frames": 67,
+   "props": {
+    "src": "upsc/student_cleared_exam.mp4",
+    "srcW": 720,
+    "srcH": 1280,
+    "at": 0.5,
+    "focusY": 0.32
+   }
+  },
+  {
+   "kind": "clip",
+   "beat": "",
+   "t": [
+    61.53,
+    64.4
+   ],
+   "frames": 86,
+   "props": {
+    "src": "upsc/student_cleared_exam.mp4",
+    "srcW": 720,
+    "srcH": 1280,
+    "at": 8.0,
+    "focusY": 0.32
+   }
+  },
+  {
+   "kind": "clip",
+   "beat": "",
+   "t": [
+    64.4,
+    67.43
+   ],
+   "frames": 91,
+   "props": {
+    "src": "upsc/exam_hall.mp4",
+    "srcW": 720,
+    "srcH": 1280,
+    "at": 0.3
+   }
+  },
+  {
+   "kind": "title",
+   "beat": "end",
+   "t": [
+    67.43,
+    70.5
+   ],
+   "frames": 92,
+   "props": {
+    "lead": "Sabhi saathiyon ko",
+    "lines": [
+     {
+      "words": [
+       {
+        "t": "Best"
+       },
+       {
+        "t": "of"
+       }
+      ],
+      "size": 200
+     },
+     {
+      "words": [
+       {
+        "t": "Luck",
+        "hero": true
+       }
+      ],
+      "size": 260
+     }
+    ]
+   },
+   "reveal": {
+    "lead": 0,
+    "lines.0.w0": 25,
+    "lines.0.w1": 32,
+    "lines.1.w0": 36
+   }
+  }
+ ],
+ "captions": [
+  {
+   "from": 0,
+   "to": 34,
+   "text": "Saathiyon, neta ke liye"
+  },
+  {
+   "from": 34,
+   "to": 69,
+   "text": "ek *saal* shayad maayne"
+  },
+  {
+   "from": 69,
+   "to": 91,
+   "text": "na rakhta ho"
+  },
+  {
+   "from": 91,
+   "to": 132,
+   "text": "lekin taiyari karne waale"
+  },
+  {
+   "from": 132,
+   "to": 170,
+   "text": "*chhatra* se poochhiye"
+  },
+  {
+   "from": 170,
+   "to": 198,
+   "text": "ki ek saal ki *keemat*"
+  },
+  {
+   "from": 198,
+   "to": 218,
+   "text": "kya hoti hai"
+  },
+  {
+   "from": 218,
+   "to": 242,
+   "text": "Gaon mein *pita*"
+  },
+  {
+   "from": 242,
+   "to": 276,
+   "text": "kheti ki kamai mein se"
+  },
+  {
+   "from": 276,
+   "to": 323,
+   "text": "kamre ka *kiraya* bhejta hai"
+  },
+  {
+   "from": 323,
+   "to": 356,
+   "text": "*Maa* apne kharchon mein"
+  },
+  {
+   "from": 356,
+   "to": 380,
+   "text": "katauti karke"
+  },
+  {
+   "from": 380,
+   "to": 412,
+   "text": "*kitaabein* dilaati hai"
+  },
+  {
+   "from": 412,
+   "to": 460,
+   "text": "aur jab pariksha *talti* hai"
+  },
+  {
+   "from": 460,
+   "to": 506,
+   "text": "toh sirf *tareekh* nahi badalti"
+  },
+  {
+   "from": 506,
+   "to": 536,
+   "text": "poore parivaar ka"
+  },
+  {
+   "from": 536,
+   "to": 577,
+   "text": "*intezaar* badh jaata hai"
+  },
+  {
+   "from": 577,
+   "to": 614,
+   "text": "Uttar Pradesh mein *PCS*"
+  },
+  {
+   "from": 614,
+   "to": 656,
+   "text": "pariksha aur aarakshan ko lekar"
+  },
+  {
+   "from": 656,
+   "to": 686,
+   "text": "*vivaad* chal raha hai"
+  },
+  {
+   "from": 686,
+   "to": 727,
+   "text": "Chhatron ki chintaon ka"
+  },
+  {
+   "from": 727,
+   "to": 762,
+   "text": "*samaadhaan* hona chahiye"
+  },
+  {
+   "from": 762,
+   "to": 791,
+   "text": "*Akhilesh* Yadav hon"
+  },
+  {
+   "from": 791,
+   "to": 820,
+   "text": "ya koi anya neta"
+  },
+  {
+   "from": 820,
+   "to": 862,
+   "text": "yuvaon ke bhavishya par"
+  },
+  {
+   "from": 862,
+   "to": 890,
+   "text": "*rajneeti* nahi"
+  },
+  {
+   "from": 890,
+   "to": 936,
+   "text": "balki *vyavastha* sudhaarne ki"
+  },
+  {
+   "from": 936,
+   "to": 959,
+   "text": "baat honi chahiye"
+  },
+  {
+   "from": 959,
+   "to": 1004,
+   "text": "*Yogi* sarkaar ne 2024 mein"
+  },
+  {
+   "from": 1004,
+   "to": 1050,
+   "text": "*paper leak* aur"
+  },
+  {
+   "from": 1050,
+   "to": 1104,
+   "text": "nakal ke khilaaf *sakht* kaanoon banaya"
+  },
+  {
+   "from": 1113,
+   "to": 1137,
+   "text": "Ab zaroori hai ki"
+  },
+  {
+   "from": 1137,
+   "to": 1169,
+   "text": "parikshaayein *samay* par hon"
+  },
+  {
+   "from": 1169,
+   "to": 1218,
+   "text": "*aarakshan* ke niyamon ka paalan ho"
+  },
+  {
+   "from": 1218,
+   "to": 1259,
+   "text": "aur yogya abhyarthiyon ko"
+  },
+  {
+   "from": 1259,
+   "to": 1299,
+   "text": "bina *bhedbhav* ke naukri mile"
+  },
+  {
+   "from": 1299,
+   "to": 1326,
+   "text": "Kal yaani ki"
+  },
+  {
+   "from": 1326,
+   "to": 1351,
+   "text": "*6 December* ko"
+  },
+  {
+   "from": 1351,
+   "to": 1387,
+   "text": "Uttar Pradesh ke sabhi"
+  },
+  {
+   "from": 1387,
+   "to": 1414,
+   "text": "25 jilon mein"
+  },
+  {
+   "from": 1414,
+   "to": 1450,
+   "text": "*PCS* prarambhik"
+  },
+  {
+   "from": 1450,
+   "to": 1485,
+   "text": "pariksha hone ja rahi hai"
+  },
+  {
+   "from": 1485,
+   "to": 1516,
+   "text": "Sabhi abhyarthiyon se"
+  },
+  {
+   "from": 1516,
+   "to": 1543,
+   "text": "bas itna kahunga"
+  },
+  {
+   "from": 1543,
+   "to": 1590,
+   "text": "netaon ke liye agla chunav"
+  },
+  {
+   "from": 1590,
+   "to": 1614,
+   "text": "*mahatvapurn* hai"
+  },
+  {
+   "from": 1614,
+   "to": 1647,
+   "text": "lekin aapke liye"
+  },
+  {
+   "from": 1647,
+   "to": 1669,
+   "text": "*agli pariksha*"
+  },
+  {
+   "from": 1669,
+   "to": 1713,
+   "text": "Rajneetik vivaadon ko"
+  },
+  {
+   "from": 1713,
+   "to": 1752,
+   "text": "bhoolkar poore *aatmavishwas* se"
+  },
+  {
+   "from": 1752,
+   "to": 1779,
+   "text": "pariksha dijiye"
+  },
+  {
+   "from": 1779,
+   "to": 1814,
+   "text": "Aapki *safalta* hi"
+  },
+  {
+   "from": 1814,
+   "to": 1860,
+   "text": "aapke maata-pita ke varshon ki"
+  },
+  {
+   "from": 1860,
+   "to": 1893,
+   "text": "*tapasya* ka sabse"
+  },
+  {
+   "from": 1893,
+   "to": 1932,
+   "text": "khoobsurat parinaam hogi"
+  },
+  {
+   "from": 1932,
+   "to": 1977,
+   "text": "Sabhi bhaavi *prashasnik*"
+  },
+  {
+   "from": 1977,
+   "to": 2023,
+   "text": "adhikariyon ko haardik shubhkaamnayein"
+  },
+  {
+   "from": 2023,
+   "to": 2048,
+   "text": "Sabhi saathiyon ko"
+  },
+  {
+   "from": 2048,
+   "to": 2071,
+   "text": "*best of luck*"
+  },
+  {
+   "from": 2071,
+   "to": 2115,
+   "text": "aur behtareen pariksha dene jaiye"
+  }
+ ]
+}

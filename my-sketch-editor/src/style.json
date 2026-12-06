@@ -1,0 +1,387 @@
+{
+  "id": "my-sketch",
+  "name": "My Sketch",
+  "description": "A hand-drawn whiteboard style: Caveat headlines and Virgil text on a paper grid, a yellow marker highlight on the word that matters, cards with hand-drawn borders and tape, hand-drawn icons, the camera taped to the page under a torn edge, and lines that arrive like drawn animation.",
+  "type": {
+    "display": {
+      "family": "Anton",
+      "fallback": "sans-serif",
+      "weight": 400,
+      "style": "normal",
+      "tracking": 0,
+      "case": "uppercase",
+      "metrics": "anton",
+      "layout": {
+        "match": "cap",
+        "fit": "cap",
+        "fitScale": 1.35,
+        "measure": 1,
+        "lineHeight": 1.1
+      },
+      "scale": 1.1
+    },
+    "accent": {
+      "family": "Caveat",
+      "fallback": "cursive",
+      "weight": 400,
+      "style": "normal",
+      "tracking": 0,
+      "case": "none",
+      "metrics": "caveat-400",
+      "layout": {
+        "match": "x",
+        "fit": "width",
+        "fitScale": 1,
+        "measure": null,
+        "lineHeight": null
+      }
+    },
+    "body": {
+      "family": "Virgil",
+      "fallback": "cursive",
+      "weight": 400,
+      "style": "normal",
+      "tracking": 0,
+      "case": "none",
+      "metrics": "virgil",
+      "layout": {
+        "match": "x",
+        "fit": "width",
+        "fitScale": 1,
+        "measure": 34,
+        "lineHeight": 2.7
+      }
+    },
+    "label": {
+      "family": "Virgil",
+      "fallback": "cursive",
+      "weight": 400,
+      "style": "normal",
+      "tracking": 0.06,
+      "case": "uppercase",
+      "metrics": "virgil",
+      "layout": {
+        "match": "cap",
+        "fit": "width",
+        "fitScale": 1,
+        "measure": null,
+        "lineHeight": null
+      }
+    },
+    "code": {
+      "family": "JetBrains Mono",
+      "fallback": "monospace",
+      "weight": 400,
+      "style": "normal",
+      "tracking": 0,
+      "case": "none",
+      "metrics": "jetbrains-mono",
+      "layout": {
+        "match": "none",
+        "fit": "width",
+        "fitScale": 1,
+        "measure": null,
+        "lineHeight": null
+      }
+    }
+  },
+  "palette": {
+    "base": "#22282B",
+    "panel": "#2B3236",
+    "surface": "#333B40",
+    "line": "#46505A",
+    "faint": "#6B7680",
+    "muted": "#94A0AA",
+    "text": "#F5F1E6",
+    "textSoft": "#C9C2B0",
+    "ink": "#1F2328",
+    "inkSoft": "#5A6068",
+    "win": "#FFD43B",
+    "friction": "#E5484D",
+    "extended": {
+      "blue": "#3B82F6",
+      "green": "#22C55E",
+      "pink": "#FF7AB6",
+      "orange": "#FF8A3D"
+    },
+    "heroRotation": [
+      "win",
+      "pink",
+      "green",
+      "orange"
+    ]
+  },
+  "grounds": {
+    "dark": {
+      "colour": "#22282B",
+      "texture": null,
+      "glows": [],
+      "pattern": null,
+      "vignette": null
+    },
+    "light": {
+      "colour": "#FBF7EE",
+      "texture": null,
+      "glows": [],
+      "pattern": null,
+      "vignette": null
+    }
+  },
+  "backdrops": [
+    {
+      "kind": "paper",
+      "size": 56,
+      "alpha": 0.1,
+      "lines": "grid",
+      "margin": false,
+      "grain": 0.45
+    },
+    {
+      "kind": "halftone",
+      "size": 30,
+      "alpha": 0.14,
+      "from": "corner"
+    }
+  ],
+  "signature": {
+    "surface": "glass",
+    "mark": "highlight",
+    "icons": "sketch",
+    "reveal": "rise",
+    "chrome": "tape",
+    "edge": "torn",
+    "tilt": 0,
+    "rough": 1.6,
+    "boil": 0
+  },
+  "cards": {
+    "dark": {
+      "top": "#2B3236",
+      "fill": "#2B3236",
+      "bottom": "#2B3236",
+      "up": "#333B40",
+      "up2": "#3B444A",
+      "radius": 28,
+      "lightCatch": 0,
+      "shadow": {
+        "dx": 0,
+        "dy": 12,
+        "blur": 24,
+        "colour": "#000000",
+        "alpha": 0.3
+      },
+      "ring": null
+    },
+    "light": {
+      "top": "#FFFFFF",
+      "fill": "#FFFFFF",
+      "bottom": "#FFFFFF",
+      "up": "#F6F1E4",
+      "up2": "#EEE7D6",
+      "radius": 28,
+      "lightCatch": 0,
+      "shadow": {
+        "dx": 0,
+        "dy": 10,
+        "blur": 20,
+        "colour": "#000000",
+        "alpha": 0.08
+      },
+      "ring": null
+    }
+  },
+  "subtitles": {
+    "voice": "body",
+    "weight": 700,
+    "size": 44,
+    "case": "none",
+    "tracking": -0.01,
+    "colour": {
+      "dark": "#FFFFFF",
+      "light": "#120F2E"
+    },
+    "outline": null,
+    "shadow": {
+      "dark": "0 2px 18px rgba(0,0,0,0.35)",
+      "light": null
+    },
+    "backing": {
+      "kind": "glass",
+      "dark": "rgba(255,255,255,0.12)",
+      "light": "rgba(255,255,255,0.6)"
+    },
+    "key": {
+      "voice": "body",
+      "weight": 800,
+      "style": "normal",
+      "size": 44,
+      "colour": "hero",
+      "box": null,
+      "mark": null
+    },
+    "laneY": 1470,
+    "words": [
+      2,
+      5
+    ],
+    "enter": "rise"
+  },
+  "composition": {
+    "ground": "light",
+    "align": "left",
+    "margin": 96,
+    "top": 230,
+    "gap": {
+      "eyebrow": 28,
+      "tagline": 18,
+      "object": 74
+    }
+  },
+  "presenter": {
+    "layouts": {
+      "full": true,
+      "halfBand": true,
+      "tile": true
+    },
+    "openOn": [
+      "halfBand",
+      "full"
+    ],
+    "halfBand": {
+      "feather": 0,
+      "rule": null
+    },
+    "tile": {
+      "radius": 44,
+      "ring": {
+        "width": 12,
+        "colour": "#FFFFFF"
+      },
+      "shadow": "0 18px 34px rgba(0,0,0,0.22)"
+    },
+    "rim": null
+  },
+  "transitions": {
+    "cut": true,
+    "ease": {
+      "enabled": false,
+      "dy": 36,
+      "sink": 0.015,
+      "frames": 9
+    },
+    "zoomThrough": {
+      "enabled": true,
+      "frames": 4
+    },
+    "flash": {
+      "enabled": true,
+      "colour": "hero",
+      "frames": 2
+    },
+    "wipe": {
+      "enabled": true,
+      "frames": 12
+    }
+  },
+  "motion": {
+    "reveal": {
+      "bezier": [
+        0.145,
+        0.829,
+        0.29,
+        1
+      ],
+      "frames": 14,
+      "stagger": 3
+    },
+    "leave": [
+      0.647,
+      0,
+      0.919,
+      0.352
+    ],
+    "glide": [
+      0.528,
+      0,
+      0.147,
+      1
+    ],
+    "spring": {
+      "w": 0.458,
+      "z": 0.404
+    },
+    "punch": {
+      "amount": 0.137,
+      "frames": 3
+    },
+    "rise": 77
+  },
+  "pace": {
+    "short": {
+      "secondsPerChange": [
+        2,
+        2.5
+      ],
+      "punchIns": "every-line"
+    },
+    "long": {
+      "secondsPerChange": [
+        4,
+        5.5
+      ]
+    },
+    "endHoldMax": 1.5,
+    "wordsPerMinute": [
+      174,
+      212
+    ]
+  },
+  "scenes": {
+    "brings": [
+      "doodle"
+    ],
+    "avoid": [],
+    "beats": {
+      "hook": {
+        "use": [
+          "title",
+          "talk:halfBand"
+        ]
+      },
+      "payoff": {
+        "use": [
+          "doodle",
+          "talk:full"
+        ]
+      },
+      "item": {
+        "use": [
+          "list"
+        ],
+        "in": "wipe"
+      },
+      "number": {
+        "use": [
+          "stat"
+        ]
+      },
+      "point": {
+        "use": [
+          "talk:full"
+        ]
+      },
+      "proof": {
+        "use": [
+          "quote"
+        ],
+        "in": "wipe"
+      },
+      "end": {
+        "use": [
+          "doodle",
+          "talk:full"
+        ]
+      }
+    }
+  }
+}
