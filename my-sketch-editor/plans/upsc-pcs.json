@@ -2,10 +2,10 @@
  "style": "my-sketch",
  "hero": "pink",
  "aroll": {
-  "src": "upsc/aroll.mp4",
+  "src": "upsc/aroll_cut.mp4",
   "srcW": 720,
   "srcH": 1280,
-  "track": "upsc/track.json",
+  "track": "upsc/track_cut.json",
   "scale": 1.1,
   "eyeY": 330,
   "punches": [
@@ -18,56 +18,40 @@
    862,
    959,
    1076,
-   1159,
+   1113,
+   1265,
+   1299,
    1326,
-   1360,
-   1387,
-   1412,
-   1708,
+   1351,
+   1647,
+   1669,
    1730,
-   1791,
-   1840,
-   2109
+   1779,
+   2048
   ]
  },
  "shots": [
   {
-   "kind": "title",
+   "kind": "clip",
    "beat": "hook",
    "t": [
-    0,
-    3.04
+    0.0,
+    3.03
    ],
    "frames": 91,
    "props": {
-    "lead": "Neta ke liye",
-    "lines": [
-     {
-      "words": [
-       {
-        "t": "Ek"
-       },
-       {
-        "t": "Saal",
-        "hero": true
-       }
-      ],
-      "size": 260
-     }
-    ]
-   },
-   "reveal": {
-    "lead": 17,
-    "lines.0.w0": 34,
-    "lines.0.w1": 40
+    "src": "upsc/student_exan_hall.mp4",
+    "srcW": 720,
+    "srcH": 1280,
+    "at": 0.5
    }
   },
   {
    "kind": "clip",
    "beat": "",
    "t": [
-    3.04,
-    5.06
+    3.03,
+    5.07
    ],
    "frames": 61,
    "props": {
@@ -81,8 +65,8 @@
    "kind": "title",
    "beat": "",
    "t": [
-    5.06,
-    7.26
+    5.07,
+    7.27
    ],
    "frames": 66,
    "props": {
@@ -123,8 +107,8 @@
    "kind": "sketch",
    "beat": "",
    "t": [
-    7.26,
-    10.76
+    7.27,
+    10.77
    ],
    "frames": 105,
    "props": {
@@ -159,8 +143,8 @@
    "kind": "sketch",
    "beat": "",
    "t": [
-    10.76,
-    13.72
+    10.77,
+    13.73
    ],
    "frames": 89,
    "props": {
@@ -195,8 +179,8 @@
    "kind": "clip",
    "beat": "",
    "t": [
-    13.72,
-    15.58
+    13.73,
+    15.57
    ],
    "frames": 55,
    "props": {
@@ -210,8 +194,8 @@
    "kind": "title",
    "beat": "",
    "t": [
-    15.58,
-    19.24
+    15.57,
+    19.23
    ],
    "frames": 110,
    "props": {
@@ -246,8 +230,8 @@
    "kind": "news",
    "beat": "news",
    "t": [
-    19.24,
-    22.88
+    19.23,
+    22.87
    ],
    "frames": 109,
    "props": {
@@ -265,8 +249,8 @@
    "kind": "clip",
    "beat": "",
    "t": [
-    22.88,
-    24.22
+    22.87,
+    24.23
    ],
    "frames": 41,
    "props": {
@@ -282,7 +266,7 @@
    "kind": "clip",
    "beat": "",
    "t": [
-    24.22,
+    24.23,
     25.4
    ],
    "frames": 35,
@@ -353,7 +337,7 @@
    "beat": "",
    "t": [
     28.2,
-    31.96
+    31.97
    ],
    "frames": 113,
    "props": {
@@ -397,8 +381,8 @@
    "kind": "clip",
    "beat": "",
    "t": [
-    31.96,
-    33.18
+    31.97,
+    33.17
    ],
    "frames": 36,
    "props": {
@@ -413,10 +397,10 @@
    "kind": "news",
    "beat": "news",
    "t": [
-    33.18,
-    38.64
+    33.17,
+    37.1
    ],
-   "frames": 164,
+   "frames": 118,
    "props": {
     "outlet": "Scroll",
     "domain": "scroll.in",
@@ -437,10 +421,10 @@
    "kind": "rows",
    "beat": "",
    "t": [
-    38.64,
-    45.34
+    37.1,
+    43.3
    ],
-   "frames": 201,
+   "frames": 186,
    "props": {
     "title": "Ab zaroori",
     "rows": [
@@ -458,17 +442,17 @@
    },
    "reveal": {
     "title": 0,
-    "rows.0": 39,
-    "rows.1": 71,
-    "rows.2": 161
+    "rows.0": 24,
+    "rows.1": 56,
+    "rows.2": 146
    }
   },
   {
    "kind": "news",
    "beat": "news",
    "t": [
-    45.34,
-    49.18
+    43.3,
+    47.13
    ],
    "frames": 115,
    "props": {
@@ -486,8 +470,8 @@
    "kind": "clip",
    "beat": "",
    "t": [
-    49.18,
-    51.54
+    47.13,
+    49.5
    ],
    "frames": 71,
    "props": {
@@ -501,8 +485,8 @@
    "kind": "clip",
    "beat": "",
    "t": [
-    51.54,
-    53.46
+    49.5,
+    51.43
    ],
    "frames": 58,
    "props": {
@@ -516,8 +500,8 @@
    "kind": "clip",
    "beat": "",
    "t": [
-    53.46,
-    54.5
+    51.43,
+    52.47
    ],
    "frames": 31,
    "props": {
@@ -532,8 +516,8 @@
    "kind": "rows",
    "beat": "",
    "t": [
-    54.5,
-    57.68
+    52.47,
+    55.63
    ],
    "frames": 95,
    "props": {
@@ -560,8 +544,8 @@
    "kind": "clip",
    "beat": "",
    "t": [
-    57.68,
-    59.7
+    55.63,
+    57.67
    ],
    "frames": 61,
    "props": {
@@ -575,8 +559,8 @@
    "kind": "title",
    "beat": "",
    "t": [
-    59.7,
-    61.32
+    57.67,
+    59.3
    ],
    "frames": 49,
    "props": {
@@ -617,8 +601,8 @@
    "kind": "clip",
    "beat": "",
    "t": [
-    61.32,
-    63.56
+    59.3,
+    61.53
    ],
    "frames": 67,
    "props": {
@@ -633,8 +617,8 @@
    "kind": "clip",
    "beat": "",
    "t": [
-    63.56,
-    66.44
+    61.53,
+    64.4
    ],
    "frames": 86,
    "props": {
@@ -649,8 +633,8 @@
    "kind": "clip",
    "beat": "",
    "t": [
-    66.44,
-    69.46
+    64.4,
+    67.43
    ],
    "frames": 91,
    "props": {
@@ -664,8 +648,8 @@
    "kind": "title",
    "beat": "end",
    "t": [
-    69.46,
-    72.54
+    67.43,
+    70.5
    ],
    "frames": 92,
    "props": {
@@ -858,148 +842,148 @@
    "text": "nakal ke khilaaf *sakht* kaanoon banaya"
   },
   {
-   "from": 1159,
-   "to": 1198,
+   "from": 1113,
+   "to": 1137,
    "text": "Ab zaroori hai ki"
   },
   {
-   "from": 1198,
-   "to": 1230,
+   "from": 1137,
+   "to": 1169,
    "text": "parikshaayein *samay* par hon"
   },
   {
-   "from": 1230,
-   "to": 1279,
+   "from": 1169,
+   "to": 1218,
    "text": "*aarakshan* ke niyamon ka paalan ho"
   },
   {
-   "from": 1279,
-   "to": 1320,
+   "from": 1218,
+   "to": 1259,
    "text": "aur yogya abhyarthiyon ko"
   },
   {
-   "from": 1320,
-   "to": 1360,
+   "from": 1259,
+   "to": 1299,
    "text": "bina *bhedbhav* ke naukri mile"
   },
   {
-   "from": 1360,
-   "to": 1387,
+   "from": 1299,
+   "to": 1326,
    "text": "Kal yaani ki"
   },
   {
-   "from": 1387,
-   "to": 1412,
+   "from": 1326,
+   "to": 1351,
    "text": "*6 December* ko"
   },
   {
-   "from": 1412,
-   "to": 1448,
+   "from": 1351,
+   "to": 1387,
    "text": "Uttar Pradesh ke sabhi"
   },
   {
-   "from": 1448,
-   "to": 1475,
+   "from": 1387,
+   "to": 1414,
    "text": "25 jilon mein"
   },
   {
-   "from": 1475,
-   "to": 1511,
+   "from": 1414,
+   "to": 1450,
    "text": "*PCS* prarambhik"
   },
   {
-   "from": 1511,
-   "to": 1546,
+   "from": 1450,
+   "to": 1485,
    "text": "pariksha hone ja rahi hai"
   },
   {
-   "from": 1546,
-   "to": 1577,
+   "from": 1485,
+   "to": 1516,
    "text": "Sabhi abhyarthiyon se"
   },
   {
-   "from": 1577,
-   "to": 1604,
+   "from": 1516,
+   "to": 1543,
    "text": "bas itna kahunga"
   },
   {
-   "from": 1604,
-   "to": 1651,
+   "from": 1543,
+   "to": 1590,
    "text": "netaon ke liye agla chunav"
   },
   {
-   "from": 1651,
-   "to": 1675,
+   "from": 1590,
+   "to": 1614,
    "text": "*mahatvapurn* hai"
   },
   {
-   "from": 1675,
-   "to": 1708,
+   "from": 1614,
+   "to": 1647,
    "text": "lekin aapke liye"
   },
   {
-   "from": 1708,
-   "to": 1730,
+   "from": 1647,
+   "to": 1669,
    "text": "*agli pariksha*"
   },
   {
-   "from": 1730,
-   "to": 1774,
+   "from": 1669,
+   "to": 1713,
    "text": "Rajneetik vivaadon ko"
   },
   {
-   "from": 1774,
-   "to": 1813,
+   "from": 1713,
+   "to": 1752,
    "text": "bhoolkar poore *aatmavishwas* se"
   },
   {
-   "from": 1813,
-   "to": 1840,
+   "from": 1752,
+   "to": 1779,
    "text": "pariksha dijiye"
   },
   {
-   "from": 1840,
-   "to": 1875,
+   "from": 1779,
+   "to": 1814,
    "text": "Aapki *safalta* hi"
   },
   {
-   "from": 1875,
-   "to": 1921,
+   "from": 1814,
+   "to": 1860,
    "text": "aapke maata-pita ke varshon ki"
   },
   {
-   "from": 1921,
-   "to": 1954,
+   "from": 1860,
+   "to": 1893,
    "text": "*tapasya* ka sabse"
   },
   {
-   "from": 1954,
-   "to": 1993,
+   "from": 1893,
+   "to": 1932,
    "text": "khoobsurat parinaam hogi"
   },
   {
-   "from": 1993,
-   "to": 2038,
+   "from": 1932,
+   "to": 1977,
    "text": "Sabhi bhaavi *prashasnik*"
   },
   {
-   "from": 2038,
-   "to": 2084,
+   "from": 1977,
+   "to": 2023,
    "text": "adhikariyon ko haardik shubhkaamnayein"
   },
   {
-   "from": 2084,
-   "to": 2109,
+   "from": 2023,
+   "to": 2048,
    "text": "Sabhi saathiyon ko"
   },
   {
-   "from": 2109,
-   "to": 2132,
+   "from": 2048,
+   "to": 2071,
    "text": "*best of luck*"
   },
   {
-   "from": 2132,
-   "to": 2176,
+   "from": 2071,
+   "to": 2115,
    "text": "aur behtareen pariksha dene jaiye"
   }
  ]
