@@ -1,10 +1,11 @@
 import React from "react";
-import { AbsoluteFill, Audio, CalculateMetadataFunction, continueRender, delayRender, OffthreadVideo, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, Img, CalculateMetadataFunction, continueRender, delayRender, OffthreadVideo, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { loadFont as loadSerif } from "@remotion/google-fonts/NotoSerif";
 import { Backdrop, tornTop } from "./Backdrop";
 import { Footage, PlanCtx, Track } from "./Footage";
 import { cardIn, Drawn, Marker, parseKey, progress, shapeIn, springIn, Tape, textIn } from "./anim";
 import { FONT, fs, HERO, M, MEASURE, P } from "./style";
+import { TopSketch } from "./sketchArt";
 
 // 50-50 split: B-roll and graphics in the top half, the speaker in the bottom half.
 const SEAM = 960;
@@ -73,6 +74,8 @@ const Top: React.FC<{ shot: TopShot; idx: number; bg: "paper" | "halftone" }> = 
       return <TopNews {...p} r={r} bg={bg} idx={idx} />;
     case "title":
       return <TopTitle {...p} r={r} bg={bg} idx={idx} />;
+    case "sketch":
+      return <TopSketch {...p} r={r} bg={bg} idx={idx} />;
     case "rows":
       return <TopRows {...p} r={r} bg={bg} idx={idx} />;
     default:
@@ -105,11 +108,21 @@ const TopClip: React.FC<{ src: string; at: number; srcW: number; srcH: number; f
 /* ---------- headline words, with optional strike and hero ---------- */
 type Word = { t: string; hero?: boolean };
 type Line = { words: Word[]; size: number; strike?: boolean };
-const TopTitle: React.FC<{ lead?: string; lines: Line[]; r: R; bg: "paper" | "halftone"; idx: number }> = ({ lead, lines, r, bg, idx }) => {
+const TopTitle: React.FC<{ lead?: string; lines: Line[]; photo?: { src: string; w: number; h: number; focusY?: number }; r: R; bg: "paper" | "halftone"; idx: number }> = ({ lead, lines, photo, r, bg, idx }) => {
   const f = useCurrentFrame();
   const { hero } = { hero: HERO[(React.useContext(PlanCtx) as any).hero] };
   let y = TOP_SAFE + 20;
   const els: React.ReactNode[] = [];
+  if (photo) {
+    // a taped print of the person named, landed by the first word
+    els.push(
+      <div key="photo" style={{ position: "absolute", left: M + 6, top: y, width: photo.w, height: photo.h, padding: 12, background: "#fff", borderRadius: 18, boxShadow: "0 14px 26px rgba(0,0,0,0.16)", rotate: "-2deg", ...cardIn(f, r.photo ?? 0) }}>
+        <Img src={staticFile(photo.src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: `50% ${(photo.focusY ?? 0.3) * 100}%`, borderRadius: 10, display: "block" }} />
+        <Tape x={photo.w / 2 - 70} y={-24} r={-4} w={140} />
+      </div>,
+    );
+    y += photo.h + 40;
+  }
   if (lead) {
     const ls = fs("accent", 64);
     els.push(

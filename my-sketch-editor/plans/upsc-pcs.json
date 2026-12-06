@@ -120,7 +120,7 @@
    }
   },
   {
-   "kind": "rows",
+   "kind": "sketch",
    "beat": "",
    "t": [
     7.26,
@@ -128,29 +128,35 @@
    ],
    "frames": 105,
    "props": {
-    "rows": [
+    "items": [
      {
-      "icon": "home",
-      "t": "Gaon mein pita"
+      "art": "father",
+      "label": "Gaon mein pita"
      },
      {
-      "icon": "leaf",
-      "t": "Kheti ki kamai"
+      "art": "field",
+      "label": "Kheti ki kamai"
      },
      {
-      "icon": "coin",
-      "t": "Kamre ka kiraya"
+      "art": "room",
+      "label": "Kamre ka kiraya"
+     }
+    ],
+    "arrows": [
+     {
+      "from": 1,
+      "to": 2
      }
     ]
    },
    "reveal": {
-    "rows.0": 0,
-    "rows.1": 24,
-    "rows.2": 58
+    "items.0": 0,
+    "items.1": 24,
+    "items.2": 58
    }
   },
   {
-   "kind": "rows",
+   "kind": "sketch",
    "beat": "",
    "t": [
     10.76,
@@ -158,25 +164,31 @@
    ],
    "frames": 89,
    "props": {
-    "rows": [
+    "items": [
      {
-      "icon": "user",
-      "t": "Maa"
+      "art": "mother",
+      "label": "Maa"
      },
      {
-      "icon": "down",
-      "t": "Kharchon mein katauti"
+      "art": "cut",
+      "label": "Kharchon mein katauti"
      },
      {
-      "icon": "book",
-      "t": "Kitaabein"
+      "art": "books",
+      "label": "Kitaabein"
+     }
+    ],
+    "arrows": [
+     {
+      "from": 1,
+      "to": 2
      }
     ]
    },
    "reveal": {
-    "rows.0": 0,
-    "rows.1": 33,
-    "rows.2": 57
+    "items.0": 0,
+    "items.1": 33,
+    "items.2": 57
    }
   },
   {
@@ -262,7 +274,8 @@
     "srcW": 720,
     "srcH": 1280,
     "at": 2.0,
-    "focusY": 0.0
+    "focusY": 1.0,
+    "zoom": 1.25
    }
   },
   {
@@ -299,7 +312,7 @@
         "t": "Yadav"
        }
       ],
-      "size": 158
+      "size": 118
      },
      {
       "words": [
@@ -316,9 +329,15 @@
         "t": "neta"
        }
       ],
-      "size": 140
+      "size": 92
      }
-    ]
+    ],
+    "photo": {
+     "src": "upsc/akhilesh.jpg",
+     "w": 600,
+     "h": 400,
+     "focusY": 0.25
+    }
    },
    "reveal": {
     "lines.0.w0": 0,
